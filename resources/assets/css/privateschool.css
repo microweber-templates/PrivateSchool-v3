@@ -1,0 +1,271 @@
+/* =====================================================================
+   Private School - standalone identity styles
+   Scoped under body.PrivateSchool. Palette + type ported from the
+   legacy private-school template (primary #f4a261, Jost).
+   ===================================================================== */
+
+body.PrivateSchool {
+    font-family: var(--mw-font-family-sans-serif, 'Jost', sans-serif);
+    color: var(--mw-body-color, #212529);
+    font-size: var(--mw-body-font-size, 16px);
+    line-height: var(--mw-line-height, 1.6);
+    margin: 0;
+    background-color: var(--mw-background-color, #ffffff);
+}
+
+body.PrivateSchool h1,
+body.PrivateSchool h2,
+body.PrivateSchool h3,
+body.PrivateSchool h4,
+body.PrivateSchool h5,
+body.PrivateSchool h6 {
+    font-family: var(--mw-font-family-sans-serif, 'Jost', sans-serif);
+    color: var(--mw-heading-color, #1d2733);
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+body.PrivateSchool h1 { font-size: clamp(38px, 6vw, var(--mw-heading-one, 64px)); }
+body.PrivateSchool h2 { font-size: clamp(32px, 5vw, var(--mw-heading-two, 52px)); }
+body.PrivateSchool h3 { font-size: clamp(26px, 4vw, var(--mw-heading-three, 44px)); }
+body.PrivateSchool h4 { font-size: var(--mw-heading-four, 32px); }
+body.PrivateSchool h5 { font-size: var(--mw-heading-five, 24px); }
+body.PrivateSchool h6 { font-size: var(--mw-heading-six, 20px); }
+
+body.PrivateSchool p {
+    color: var(--mw-paragraph-color, #41464b);
+    font-size: var(--mw-paragraph-size, 16px);
+}
+
+body.PrivateSchool a {
+    color: var(--mw-link-color, #f4a261);
+    text-decoration: none;
+}
+
+body.PrivateSchool img { max-width: 100%; height: auto; }
+
+/* ---- Buttons ---- */
+body.PrivateSchool .btn,
+body.PrivateSchool .ps-btn {
+    display: inline-block;
+    font-size: var(--mw-btn-font-size, 16px);
+    font-weight: 500;
+    padding: var(--mw-btn-padding-block, 15px) var(--mw-btn-padding-inline, 24px);
+    border-radius: var(--mw-btn-border-radius, 33px);
+    border: var(--mw-btn-border-size, 2px) var(--mw-btn-border-style, solid) var(--mw-btn-border-color, #f4a261);
+    background-color: var(--mw-btn-background-color, #f4a261);
+    color: var(--mw-btn-text-color, #ffffff);
+    cursor: pointer;
+    transition: all .25s ease;
+    line-height: 1.2;
+}
+
+body.PrivateSchool .btn:hover,
+body.PrivateSchool .ps-btn:hover {
+    background-color: var(--mw-btn-background-hover-color, #e76f51);
+    border-color: var(--mw-btn-background-hover-color, #e76f51);
+    color: var(--mw-btn-text-hover-color, #ffffff);
+}
+
+body.PrivateSchool .btn-outline,
+body.PrivateSchool .ps-btn-outline {
+    background-color: transparent;
+    color: var(--mw-btn-outline-text-color, #f4a261);
+    border-color: var(--mw-btn-outline-border-color, #f4a261);
+}
+
+body.PrivateSchool .btn-outline:hover,
+body.PrivateSchool .ps-btn-outline:hover {
+    background-color: var(--mw-btn-outline-background-hover-color, #f4a261);
+    color: var(--mw-btn-outline-text-hover-color, #ffffff);
+}
+
+/* ---- Section rhythm ---- */
+body.PrivateSchool .ps-section { padding: 90px 0; }
+body.PrivateSchool .ps-section-sm { padding: 56px 0; }
+body.PrivateSchool .ps-kicker {
+    color: var(--mw-primary-color, #f4a261);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+body.PrivateSchool .ps-lead { font-size: 18px; color: var(--mw-paragraph-color, #41464b); }
+
+/* ---- Masthead / navigation ---- */
+body.PrivateSchool .ps-header {
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+    background: var(--mw-header-background-color, #ffffff);
+    border-bottom: 1px solid #eef0f2;
+    padding: var(--mw-header-padding-block, 10px) 0;
+    backdrop-filter: saturate(180%) blur(20px);
+}
+body.PrivateSchool .ps-header .ps-brand {
+    font-weight: 700;
+    font-size: 22px;
+    color: var(--mw-heading-color, #1d2733);
+    text-decoration: none;
+}
+body.PrivateSchool .ps-header .ps-brand span { color: var(--mw-primary-color, #f4a261); }
+body.PrivateSchool .ps-nav { display: flex; align-items: center; gap: 28px; }
+body.PrivateSchool .ps-nav a {
+    color: var(--mw-header-link-color, #212529);
+    font-size: var(--mw-header-font-size, 16px);
+    font-weight: 500;
+    transition: color .2s ease;
+}
+body.PrivateSchool .ps-nav a:hover { color: var(--mw-header-link-hover-color, #f4a261); }
+body.PrivateSchool .ps-nav-toggle {
+    display: none;
+    background: none;
+    border: 0;
+    font-size: 28px;
+    line-height: 1;
+    color: var(--mw-heading-color, #1d2733);
+    cursor: pointer;
+}
+
+/* ---- Hero ---- */
+body.PrivateSchool .ps-hero {
+    position: relative;
+    min-height: 82vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+}
+body.PrivateSchool .ps-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, .55);
+}
+body.PrivateSchool .ps-hero .ps-hero-inner { position: relative; z-index: 2; max-width: 820px; padding: 0 20px; }
+body.PrivateSchool .ps-hero h1 { color: #fff; margin-bottom: 20px; }
+body.PrivateSchool .ps-hero p { color: rgba(255, 255, 255, .9); font-size: 20px; margin-bottom: 28px; }
+
+/* ---- Parallax band ---- */
+body.PrivateSchool .ps-parallax {
+    position: relative;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #fff;
+}
+body.PrivateSchool .ps-parallax::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, .45);
+}
+body.PrivateSchool .ps-parallax .ps-parallax-inner { position: relative; z-index: 2; }
+body.PrivateSchool .ps-parallax h2 { color: #fff; }
+body.PrivateSchool .ps-parallax p { color: rgba(255, 255, 255, .9); }
+
+/* ---- Split content ---- */
+body.PrivateSchool .ps-media {
+    min-height: 420px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 6px;
+}
+
+/* ---- Feature cards ---- */
+body.PrivateSchool .ps-feature { display: flex; gap: 20px; align-items: flex-start; }
+body.PrivateSchool .ps-feature .ps-feature-icon {
+    flex: 0 0 auto;
+    font-size: 48px;
+    color: var(--mw-primary-color, #f4a261);
+    line-height: 1;
+}
+
+/* ---- Image cards ---- */
+body.PrivateSchool .ps-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 6px 30px rgba(29, 39, 51, .08);
+}
+body.PrivateSchool .ps-card .ps-card-img {
+    height: 320px;
+    background-size: cover;
+    background-position: center;
+}
+body.PrivateSchool .ps-card .ps-card-body { padding: 32px 28px; text-align: center; }
+
+/* ---- Big statement ---- */
+body.PrivateSchool .ps-statement .ps-statement-icon {
+    font-size: 82px;
+    color: var(--mw-primary-color, #f4a261);
+    margin-bottom: 20px;
+}
+
+/* ---- Contact block ---- */
+body.PrivateSchool .ps-contact h6 { font-weight: 400; margin-bottom: 10px; }
+
+/* ---- Footer ---- */
+body.PrivateSchool .ps-footer {
+    background: var(--mw-footer-background-color, #1d2733);
+    color: var(--mw-footer-text-color, #ffffff);
+    padding: 70px 0 28px;
+}
+body.PrivateSchool .ps-footer a { color: var(--mw-footer-link-color, #ffffff); }
+body.PrivateSchool .ps-footer a:hover { color: var(--mw-footer-hover-link-color, #f4a261); }
+body.PrivateSchool .ps-footer .ps-footer-brand { font-weight: 700; font-size: 22px; color: #fff; }
+body.PrivateSchool .ps-footer .ps-footer-brand span { color: var(--mw-primary-color, #f4a261); }
+body.PrivateSchool .ps-footer small { color: rgba(255, 255, 255, .7); }
+body.PrivateSchool .ps-footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, .12);
+    margin-top: 40px;
+    padding-top: 22px;
+}
+
+/* ---- To-top button ---- */
+body.PrivateSchool .ps-to-top {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    border: 0;
+    background: var(--mw-primary-color, #f4a261);
+    color: #fff;
+    font-size: 20px;
+    cursor: pointer;
+    z-index: 1040;
+    display: none;
+}
+body.PrivateSchool .ps-to-top.is-visible { display: block; }
+
+/* ---- Responsive nav ---- */
+@media (max-width: 991.98px) {
+    body.PrivateSchool .ps-nav-toggle { display: inline-block; }
+    body.PrivateSchool .ps-nav {
+        display: none;
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 100%;
+        flex-direction: column;
+        gap: 0;
+        background: #fff;
+        border-bottom: 1px solid #eef0f2;
+        padding: 10px 0;
+    }
+    body.PrivateSchool .ps-nav.is-open { display: flex; }
+    body.PrivateSchool .ps-nav a { padding: 12px 24px; width: 100%; }
+    body.PrivateSchool .ps-parallax { background-attachment: scroll; }
+}

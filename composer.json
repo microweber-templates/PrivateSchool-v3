@@ -1,0 +1,25 @@
+{
+    "name": "microweber-templates/privateschool",
+    "description": "Private School — a standalone child of the Base template.",
+    "type": "microweber-template",
+    "authors": [
+        {
+            "name": "Microweber Team",
+            "email": "info@microweber.com"
+        }
+    ],
+    "keywords": [
+        "website",
+        "cms",
+        "template",
+        "school",
+        "education",
+        "child",
+        "base"
+    ],
+    "extra": {
+        "preview_url": "https://privateschool.sites.microweber.page/",
+        "target-dir": "PrivateSchool"
+    },
+    "license": "MIT"
+}
