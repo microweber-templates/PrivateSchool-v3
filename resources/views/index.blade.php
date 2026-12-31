@@ -50,9 +50,9 @@ description: Home
             {{-- Hero (legacy header/skin-1) --}}
             <section class="ps-hero" style="background-image:url('{{ template_asset('img/layouts/gallery-1-2.jpg') }}')">
                 <div class="ps-hero-inner">
-                    <h1>Describe your company</h1>
-                    <p>Describe your company and services with few words and explain why you are the best choice.</p>
-                    <module type="btn" button_style="btn-primary" button_size="btn-lg px-5" text="Call to action"/>
+                    <h1>Curious minds. Confident futures.</h1>
+                    <p>A caring, academically rigorous school for grades K-12, where small classes and dedicated teachers help every student thrive.</p>
+                    <module type="btn" button_style="btn-primary" button_size="btn-lg px-5" text="Book a tour"/>
                 </div>
             </section>
 
@@ -61,8 +61,8 @@ description: Home
                 <div class="container">
                     <div class="row text-center">
                         <div class="col-lg-8 mx-auto">
-                            <h3>The future is here and belongs to you. Every dreamer is important for the universe</h3>
-                            <p class="ps-lead">It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.</p>
+                            <h3>Every child is known, challenged and encouraged to become their best</h3>
+                            <p class="ps-lead">For more than forty years our families have trusted us to pair high academic standards with character, curiosity and kindness.</p>
                         </div>
                     </div>
                 </div>
@@ -77,9 +77,9 @@ description: Home
                         </div>
                         <div class="col-12 col-lg-6 d-flex align-items-center">
                             <div class="col-md-10 mx-auto text-center py-5 px-4">
-                                <h5 class="mb-4">Look Up In The Sky</h5>
-                                <h3 class="mb-4">The Basics Of Buying A Telescope</h3>
-                                <p>To ensure the blackest blacks and sharpest colors on every print job, the Eclipse OEM-compatible toner cartridges use just premium</p>
+                                <h5 class="mb-4">Lower and Middle School</h5>
+                                <h3 class="mb-4">A Joyful Start to Lifelong Learning</h3>
+                                <p>With small classes and hands-on projects, our youngest students build strong reading, math and friendships in a warm and structured setting.</p>
                                 <br>
                                 <module type="btn" button_style="btn-primary" text="Learn More"/>
                             </div>
@@ -97,9 +97,9 @@ description: Home
                         </div>
                         <div class="col-12 col-lg-6 d-flex align-items-center">
                             <div class="col-md-10 mx-auto text-center py-5 px-4">
-                                <h5 class="mb-4">Look Up In The Sky</h5>
-                                <h3 class="mb-4">The Basics Of Buying A Telescope</h3>
-                                <p>To ensure the blackest blacks and sharpest colors on every print job, the Eclipse OEM-compatible toner cartridges use just premium</p>
+                                <h5 class="mb-4">Upper School</h5>
+                                <h3 class="mb-4">Preparing for College and Beyond</h3>
+                                <p>Honors and Advanced Placement courses, personal college counseling and real leadership roles prepare graduates for the best universities.</p>
                                 <br>
                                 <module type="btn" button_style="btn-primary" text="Learn More"/>
                             </div>
@@ -114,8 +114,8 @@ description: Home
                     <div class="row text-center">
                         <div class="col-lg-10 mx-auto">
                             <module type="breadcrumb"/>
-                            <h1 class="mb-3">Design Concept</h1>
-                            <p>It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.</p>
+                            <h1 class="mb-3">Our Educational Philosophy</h1>
+                            <p>We believe great teaching starts with relationships. Our approach balances rigorous academics with the arts, athletics and service to the community.</p>
                         </div>
                     </div>
                 </div>
@@ -129,8 +129,8 @@ description: Home
                             <div class="ps-feature text-start">
                                 <div class="ps-feature-icon"><i class="mw-micon-Alarm"></i></div>
                                 <div>
-                                    <h4>Features Title</h4>
-                                    <p>Astronomy is one of the oldest sciences of all time. When archeologists unearth ancient civilizations, even as far back as the cavemen, they invariably find art that shows mans unquenchable fascination.</p>
+                                    <h4>Small Classes, Personal Attention</h4>
+                                    <p>With an average class size of twelve and a student to teacher ratio of eight to one, every child is seen, heard and supported by teachers who know them well.</p>
                                     <module type="btn" text="Learn More" button_style="btn-primary"/>
                                 </div>
                             </div>
@@ -139,8 +139,8 @@ description: Home
                             <div class="ps-feature text-start">
                                 <div class="ps-feature-icon"><i class="mw-micon-Apple"></i></div>
                                 <div>
-                                    <h4>Features Title</h4>
-                                    <p>Astronomy is one of the oldest sciences of all time. When archeologists unearth ancient civilizations, even as far back as the cavemen, they invariably find art that shows mans unquenchable fascination.</p>
+                                    <h4>Character and Community</h4>
+                                    <p>Beyond the classroom, students grow through service projects, music, theater and competitive sports that build confidence, resilience and a lasting sense of belonging.</p>
                                     <module type="btn" text="Learn More" button_style="btn-primary"/>
                                 </div>
                             </div>
@@ -155,7 +155,7 @@ description: Home
                     <div class="row text-center">
                         <div class="col-12 col-lg-8 mx-auto ps-statement">
                             <div class="ps-statement-icon"><i class="mw-micon-Batman-Mask"></i></div>
-                            <p class="ps-lead">What if you &ldquo;think&rdquo; you don&rsquo;t know enough about your topic? Then, do some research. Read books and magazines. Do some searches on the Internet. Who knows? You might find an area, a niche, that is just waiting for you to fill it with useful information.</p>
+                            <p class="ps-lead">Choosing a school is one of the most important decisions a family makes. Visit our campus, meet our teachers, sit in on a class and see for yourself how our students learn, laugh and grow every day.</p>
                         </div>
                     </div>
                 </div>
@@ -169,10 +169,10 @@ description: Home
                             <div class="ps-card">
                                 <div class="ps-card-img" style="background-image:url('{{ template_asset('img/layouts/gallery-1-8.jpg') }}')"></div>
                                 <div class="ps-card-body">
-                                    <h3 class="mb-2">The Awesome Mountain</h3>
-                                    <p>From this moment on, choose not to let your past dictate your future. What is gone is gone &ndash; forever.</p>
+                                    <h3 class="mb-2">Admissions Open</h3>
+                                    <p>Applications are now being accepted for the coming school year. Our admissions team will guide you through every step, from first visit to first day.</p>
                                     <br>
-                                    <module type="btn" text="Button" button_style="btn-primary"/>
+                                    <module type="btn" text="Apply now" button_style="btn-primary"/>
                                 </div>
                             </div>
                         </div>
@@ -180,10 +180,10 @@ description: Home
                             <div class="ps-card">
                                 <div class="ps-card-img" style="background-image:url('{{ template_asset('img/layouts/gallery-1-9.jpg') }}')"></div>
                                 <div class="ps-card-body">
-                                    <h3 class="mb-2">The Awesome Mountain</h3>
-                                    <p>For any aspect of self-improvement, there has to be a reason for you to start and keep going.</p>
+                                    <h3 class="mb-2">Scholarships and Aid</h3>
+                                    <p>We are committed to welcoming talented students from every background through need-based financial aid and merit scholarships.</p>
                                     <br>
-                                    <module type="btn" text="Button" button_style="btn-primary"/>
+                                    <module type="btn" text="Learn more" button_style="btn-primary"/>
                                 </div>
                             </div>
                         </div>
@@ -195,8 +195,8 @@ description: Home
             <section class="ps-parallax" style="background-image:url('{{ template_asset('img/sections/main-home.jpg') }}')">
                 <div class="container">
                     <div class="ps-parallax-inner col-12 col-lg-8">
-                        <h2>Welcome to our <strong>Cliff House</strong></h2>
-                        <p class="ps-lead">The heart of the mountain</p>
+                        <h2>Welcome to our <strong>Campus</strong></h2>
+                        <p class="ps-lead">Where learning feels like home</p>
                     </div>
                 </div>
             </section>
@@ -207,7 +207,7 @@ description: Home
                     <div class="row mb-5">
                         <div class="col-12 text-center">
                             <h3>Meet our Team</h3>
-                            <p class="ps-lead">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Deserunt doloribus ducimus expedita labore non odit quibusdam repellendus sunt.</p>
+                            <p class="ps-lead">Dedicated teachers who know every student by name and help them reach their full potential.</p>
                         </div>
                     </div>
                     <module type="teamcard" template="skin-10"/>
@@ -219,8 +219,8 @@ description: Home
                 <div class="container">
                     <div class="row">
                         <div class="col-12 text-center">
-                            <h5 class="fw-bold">The amazing hubble</h5>
-                            <h1>To appreciate what is really exciting about radio astronomy, first we have to shift how we view astronomy.</h1>
+                            <h5 class="fw-bold">Admissions FAQ</h5>
+                            <h1>Everything you need to know about applying, tuition and starting at our school.</h1>
                             <div class="col-md-8 mx-auto mt-5 text-start">
                                 <module type="accordion" template="skin-2"/>
                             </div>
@@ -262,7 +262,7 @@ description: Home
                 <div class="col-lg-5">
                     <div class="edit" rel="global" field="ps-footer-about">
                         <p class="ps-footer-brand">Private<span>School</span></p>
-                        <small>This is a website builder and content management system of new generation.</small>
+                        <small>An independent K-12 school nurturing curious minds and kind hearts since 1982.</small>
                     </div>
                     <module type="menu" class="footer-menu mt-3" template="simple" name="footer_menu"/>
                 </div>
